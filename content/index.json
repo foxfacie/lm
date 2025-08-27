@@ -38,7 +38,7 @@
       "title": "Corporate Governance Best Practices for Indian Companies",
       "slug": "corporate-governance-best-practices",
       "excerpt": "Essential governance frameworks and compliance requirements for modern Indian corporations",
-      "coverImage": "/placeholder.svg?height=400&width=800",
+      "coverImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhvDXAxgCTOEThtdpp83tDpu08EEfydMrJzw&s",
       "status": "published",
       "publishedAt": "2024-01-12T00:00:00.000Z",
       "categories": [
@@ -124,7 +124,7 @@
       "title": "Major Employment Law Updates in India 2024",
       "slug": "employment-law-updates-2024",
       "excerpt": "Recent changes in labor laws, workplace regulations, and employee rights in India",
-      "coverImage": "/placeholder.svg?height=400&width=800",
+      "coverImage": "https://media.licdn.com/dms/image/v2/D4D12AQHMMIZtwPKfmw/article-cover_image-shrink_600_2000/article-cover_image-shrink_600_2000/0/1691740285030?e=2147483647&v=beta&t=XfetqRyh_XlSQkhM7FkYrhkGOiUPQmeZtx0c--INf3I",
       "status": "published",
       "publishedAt": "2024-01-10T00:00:00.000Z",
       "categories": [
@@ -240,6 +240,27 @@
       "content": "**Case Title:** *Vibhor Garg v. Neha*  \n**Case No.:** SLP(C) No. 21195/2021  \n**Judgment Date:** 14 July 2025  \n**Bench:** Justice B.V. Nagarathna & Justice Satish Chandra Sharma  \n\n---\n\n## Why This Case is Important  \n\nIn matrimonial disputes, especially divorce cases, proving cruelty or misconduct is not easy. Most of the time, these incidents happen in private, without witnesses. This case is significant because the **Supreme Court allowed secretly recorded phone conversations between spouses to be used as evidence**, even though one party argued that it violated her right to privacy.  \n\n---\n\n## What Happened in This Case  \n\n- The **husband** filed for divorce under **Section 13 of the Hindu Marriage Act, 1955**.  \n- To prove cruelty, he produced **audio recordings of his wife’s phone calls**.  \n- The **Family Court at Bathinda** accepted the recordings.  \n- The **Punjab & Haryana High Court** rejected them, saying they violated the wife’s **right to privacy under Article 21**.  \n- The matter went to the **Supreme Court**, which finally allowed the evidence.  \n\n---\n\n## Supreme Court’s Reasoning  \n\n1. **No Absolute Privacy in Spousal Communication**  \n   - Under **Section 122 of the Indian Evidence Act**, communications between husband and wife are privileged, but **not when they are fighting in court against each other**.  \n\n2. **Balancing Two Rights**  \n   - Right to privacy (Article 21) is important.  \n   - But the **right to a fair trial** is equally important.  \n   - Courts must balance both; privacy cannot be used to hide the truth.  \n\n3. **Trust Already Broken**  \n   - The Court said that if a marriage has reached a stage where spouses are spying on each other, the trust is already gone.  \n   - So, allowing such evidence is not what destroys harmony — the broken trust has already done that.  \n\n4. **Flexible Approach in Family Cases**  \n   - Under **Sections 14 & 20 of the Family Courts Act, 1984**, family courts can accept evidence even if it doesn’t follow strict technical rules, as long as it helps reach the truth.  \n\n---\n\n## Arguments by Both Sides  \n\n### Husband’s Side (Appellant)  \n- Cruelty usually happens behind closed doors — no witnesses.  \n- Secret recordings are sometimes the only way to prove it.  \n- Family Courts should be flexible about admitting evidence.  \n\n### Wife’s Side (Respondent)  \n- The recordings were taken without consent — this violates privacy.  \n- If such evidence is allowed, it will damage the sanctity of marriage.  \n\n---\n\n## The Final Decision  \n\nThe Supreme Court ruled in favour of the **husband**:  \n\n- Secretly recorded phone calls between spouses can be used as evidence in divorce proceedings.  \n- **Spousal privilege cannot override the need for a fair trial.**  \n- The Family Court’s earlier decision to admit the evidence was restored.  \n\n---\n\n## Key Takeaways for Students  \n\n- **Section 122, Evidence Act** → Spousal communication is not absolutely protected.  \n- **Article 21, Constitution** → Right to privacy is important, but not unlimited.  \n- **Family Courts Act** → Evidence rules are flexible in matrimonial disputes.  \n- **Practical Point** → Courts will focus more on finding the truth than on technical barriers when it comes to family law.  \n\n---\n\n## My Opinion  \n\nThis is a **progressive ruling**. It recognises that proving mental cruelty is very difficult without private conversations. By allowing secret recordings, the Court ensures justice is not denied.  \n\nAt the same time, law students should note the **ethical concerns** — electronic surveillance within marriages could be misused. Courts must carefully check the **authenticity and relevance** of such evidence before relying on it.  \n\n---\n\n## Why Students Should Study This Case  \n\nThis judgment is a great example of how the Supreme Court balances **fundamental rights** with the **practical needs of justice**. It’s also an important case for topics like:  \n\n- Right to Privacy (Article 21)  \n- Matrimonial Law (Hindu Marriage Act, 1955)  \n- Evidence Act (Section 122)  \n- Family Courts Act, 1984\n",
       "readingTimeMin": 4,
       "wordCount": 635,
+      "viewCount": 0
+    },
+    {
+      "id": "t",
+      "title": "testing 1234",
+      "slug": "t",
+      "excerpt": "testing 1234",
+      "status": "published",
+      "publishedAt": "2025-08-27T17:14:39.415Z",
+      "updatedAt": "2025-08-27T17:14:39.415Z",
+      "categories": [],
+      "tags": [],
+      "authors": [
+        "Editorial Team"
+      ],
+      "isFeatured": false,
+      "isEditorPick": false,
+      "author": "Editorial Team",
+      "content": "testing 1234\n",
+      "readingTimeMin": 1,
+      "wordCount": 2,
       "viewCount": 0
     },
     {
@@ -565,5 +586,5 @@
       ]
     }
   ],
-  "lastUpdated": "2025-08-26T17:55:18.092Z"
+  "lastUpdated": "2025-08-27T17:22:59.731Z"
 }
