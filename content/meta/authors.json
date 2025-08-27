@@ -1,0 +1,52 @@
+[
+  {
+    "displayName": "sonia",
+    "bioShort": "director",
+    "bioLong": "ceo",
+    "roleTitle": "owner",
+    "socials": {
+      "website": null
+    },
+    "id": "sonia",
+    "slug": "sonia"
+  },
+  {
+    "displayName": "swati",
+    "bioShort": "no one",
+    "bioLong": "no one",
+    "roleTitle": "no one",
+    "socials": {
+      "website": null
+    },
+    "id": "swati",
+    "slug": "swati"
+  },
+  {
+    "displayName": "sachin",
+    "bioShort": "no one",
+    "bioLong": "no no no",
+    "roleTitle": "no one",
+    "avatar": "",
+    "socials": {
+      "twitter": "",
+      "linkedin": "",
+      "website": ""
+    },
+    "id": "sachin",
+    "slug": "sachin"
+  },
+  {
+    "displayName": "sachin",
+    "bioShort": "cricketer",
+    "bioLong": "cricketer",
+    "roleTitle": "cricketer",
+    "avatar": "",
+    "socials": {
+      "twitter": "",
+      "linkedin": "",
+      "website": ""
+    },
+    "id": "sachin",
+    "slug": "sachin"
+  }
+]
